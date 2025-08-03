@@ -24,13 +24,13 @@ model = load_model('violence_detection_model_best.h5', compile=False)
 model.compile(optimizer=Adam(), loss='binary_crossentropy', metrics=['accuracy'])
 
 # Email configuration
-EMAIL_ADDRESS = "varunkpvkp2003@gmail.com"
-EMAIL_PASSWORD = "oqeenudjtgvsrqld"
-RECIPIENT_EMAIL = "rohankp24@gmail.com"
+EMAIL_ADDRESS = ""
+EMAIL_PASSWORD = ""
+RECIPIENT_EMAIL = ""
 
 # Telegram bot configuration
-TELEGRAM_BOT_TOKEN = '7554916364:AAEkJVKbZCO748BRBajQngsMjFk4d7mnMS4'
-TELEGRAM_CHANNEL_ID = '-4508985837'
+TELEGRAM_BOT_TOKEN = ''
+TELEGRAM_CHANNEL_ID = ''
 
 violence_counter = 0
 violence_detected = False

@@ -14,10 +14,14 @@ from tensorflow.keras.optimizers import Adam
 app = Flask(__name__)
 app.secret_key = "your_secret_key_here"  # Used for flash messages
 
-# Email credentials -- update these with your own details
-EMAIL_ADDRESS = "varunkpvkp2003@gmail.com"  # Replace with your email
-EMAIL_PASSWORD = "oqeenudjtgvsrqld"  # Replace with your password
-RECIPIENT_EMAIL = "rohankp24@gmail.com"  # Replace with recipient email
+# Email configuration
+EMAIL_ADDRESS = ""
+EMAIL_PASSWORD = ""
+RECIPIENT_EMAIL = ""
+
+# Telegram bot configuration
+TELEGRAM_BOT_TOKEN = ''
+TELEGRAM_CHANNEL_ID = ''Replace with recipient email
 
 # Folder to store uploaded videos
 UPLOAD_FOLDER = os.path.join(os.getcwd(), 'uploads')

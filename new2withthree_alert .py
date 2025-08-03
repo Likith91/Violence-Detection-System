@@ -160,12 +160,14 @@ def display_video_with_classification(video_path, model):
 
 # ---------------------- Email & Telegram Configuration ---------------------- #
 
-EMAIL_ADDRESS = "varunkpvkp2003@gmail.com"
-EMAIL_PASSWORD = "oqeenudjtgvsrqld"
-RECIPIENT_EMAIL = "rohankp24@gmail.com"
+# Email configuration
+EMAIL_ADDRESS = ""
+EMAIL_PASSWORD = ""
+RECIPIENT_EMAIL = ""
 
-TELEGRAM_BOT_TOKEN = '7554916364:AAEkJVKbZCO748BRBajQngsMjFk4d7mnMS4'
-TELEGRAM_CHANNEL_ID = '-1002287104880'
+# Telegram bot configuration
+TELEGRAM_BOT_TOKEN = ''
+TELEGRAM_CHANNEL_ID = ''
 
 # ---------------------- Global Variables ---------------------- #
 
