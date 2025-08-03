@@ -187,6 +187,8 @@ Thumbs.db
 config.py
 config.json
 .env
+.env.local
+.env.production
 credentials.json
 secrets.json
 
@@ -194,6 +196,17 @@ secrets.json
 email_config.py
 telegram_config.py
 api_keys.py
+twilio_config.py
+
+# Jupyter notebooks that might contain secrets
+*.ipynb
+predict.ipynb
+test.ipynb
+experiment*.ipynb
+
+# BFG Repo-Cleaner files
+bfg.jar
+*.bfg-report/
 
 # Logs
 *.log
