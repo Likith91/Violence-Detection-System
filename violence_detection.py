@@ -19,10 +19,13 @@ engine = pyttsx3.init()
 model = load_model('violence_detection_model_best.h5', compile=False)
 model.compile(optimizer=Adam(), loss='binary_crossentropy', metrics=['accuracy'])
 
-# Email configuration
-EMAIL_ADDRESS = "varunkpvkp2003@gmail.com"  # Replace with your email
-EMAIL_PASSWORD = "oqeenudjtgvsrqld"  # Replace with your password
-RECIPIENT_EMAIL = "rohankp24@gmail.com"  # Replace with recipient email
+# Email configuration - Import from secure config
+try:
+    from config import EMAIL_ADDRESS, EMAIL_PASSWORD, RECIPIENT_EMAIL
+except ImportError:
+    print("Error: config.py not found!")
+    print("Please copy config_template.py to config.py and fill in your credentials.")
+    exit(1)
 
 # Initialize variables
 violence_counter = 0

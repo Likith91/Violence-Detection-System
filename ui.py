@@ -23,14 +23,16 @@ engine = pyttsx3.init()
 model = load_model('violence_detection_model_best.h5', compile=False)
 model.compile(optimizer=Adam(), loss='binary_crossentropy', metrics=['accuracy'])
 
-# Email configuration
-EMAIL_ADDRESS = ""
-EMAIL_PASSWORD = ""
-RECIPIENT_EMAIL = ""
-
-# Telegram bot configuration
-TELEGRAM_BOT_TOKEN = ''
-TELEGRAM_CHANNEL_ID = ''
+# Configuration - Import from secure config
+try:
+    from config import (
+        EMAIL_ADDRESS, EMAIL_PASSWORD, RECIPIENT_EMAIL,
+        TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID
+    )
+except ImportError:
+    print("Error: config.py not found!")
+    print("Please copy config_template.py to config.py and fill in your credentials.")
+    exit(1)
 
 violence_counter = 0
 violence_detected = False

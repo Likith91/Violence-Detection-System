@@ -35,7 +35,7 @@ model = load_model('violence_detection_model_best.h5', compile=False)
 model.compile(optimizer=Adam(), loss='binary_crossentropy', metrics=['accuracy'])
  
 # Telegram bot details
-TELEGRAM_BOT_TOKEN = '7554916364:AAEkJVKbZCO748BRBajQngsMjFk4d7mnMS4'
+TELEGRAM_BOT_TOKEN = ''  # Add your token to config.py
 TELEGRAM_CHANNEL_ID = '-4508985837'  # Corrected Channel ID
 
 def predict_frame_class(frame, model):

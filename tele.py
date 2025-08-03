@@ -78,7 +78,7 @@ def send_telegram_alert(image_path):
         location = "Cam_1"  # Replace with actual location if available
         time_moment = get_time()
         # Replace the token and chat_id with your bot's token and target chat id.
-        bot = telepot.Bot('7554916364:AAEkJVKbZCO748BRBajQngsMjFk4d7mnMS4')
+        bot = telepot.Bot('YOUR_BOT_TOKEN_HERE')  # Replace with your token
         chat_id = 1190632579  # For example, a group chat id
         bot.sendMessage(chat_id, f"VIOLENCE ALERT!!\nLOCATION: {location}\nTIME: {time_moment}")
         with open(image_path, 'rb') as photo:
